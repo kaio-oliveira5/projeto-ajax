@@ -33,7 +33,7 @@ O projeto demonstra a integração com APIs e a atualização dinâmica da inter
 
 ## 📸 Preview
 
-![preview](LINK-DA-IMAGEM-AQUI)
+![preview](./preview.png)
 
 ---
 
